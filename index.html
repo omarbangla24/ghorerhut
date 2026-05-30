@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>হোম - হাওলাদার এন্টারপ্রাইজ</title>
+    <meta name="description" content="ঘরের হাট - বাংলাদেশের সেরা কাঠের ঘর, জাপানী কটেজ, রিসোর্ট নির্মাতা। ১০০% বিশুদ্ধ লোহা কাঠ দিয়ে টেকশই ও শৌখিন ঘর তৈরি। রেডিমেড ঘর এবং কাস্টম ডিজাইন সার্ভিস পাবেন।">
+    <meta name="keywords" content="কাঠের ঘর মূল্য, জাপানী কটেজ বাংলাদেশ, রিসোর্ট তৈরি, একতলা কাঠের ঘর, দোতলা কাঠের ঘর, wooden house price, cottage Bangladesh">
+    <meta name="author" content="Howlader Enterprise">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Bengali">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="হোম - হাওলাদার এন্টারপ্রাইজ">
+    <meta property="og:description" content="ঘরের হাট - বাংলাদেশের সেরা কাঠের ঘর, জাপানী কটেজ, রিসোর্ট নির্মাতা। ১০০% বিশুদ্ধ লোহা কাঠ দিয়ে টেকশই ও শৌখিন ঘর তৈরি।">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ghorerhaat.net/">
+    <meta property="og:image" content="https://ghorerhaat.net/bannere.webp">
+    <meta property="og:site_name" content="হাওলাদার এন্টারপ্রাইজ">
+    <meta property="og:locale" content="bn_BD">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="হোম - হাওলাদার এন্টারপ্রাইজ">
+    <meta name="twitter:description" content="ঘরের হাট - বাংলাদেশের সেরা কাঠের ঘর, জাপানী কটেজ, রিসোর্ট নির্মাতা।">
+    <meta name="twitter:image" content="https://ghorerhaat.net/Banner Image.jpg">
+    
+    <link rel="canonical" href="https://ghorerhaat.net/">
+    <link rel="icon" type="image/x-icon" href="https://ghorerhaat.net/favicon.ico">
+    
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/assets/img/bannere.webp'); background-size: cover; background-position: center; background-attachment: fixed; }
+        .marquee-container { overflow: hidden; white-space: nowrap; background: #f3f4f6; padding: 20px 0; }
+        .marquee-content { display: inline-block; animation: marquee 60s linear infinite; }
+        .marquee-item { display: inline-block; width: 250px; height: 180px; margin: 0 15px; background: #ddd; border-radius: 12px; overflow: hidden; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        
+        .project-slider { position: relative; overflow: hidden; border-radius: 12px; }
+        .slides-container { display: flex; transition: transform 0.5s ease; }
+        @media (min-width: 1024px) { .slides-container { flex-wrap: wrap; gap: 1.5rem; padding: 1.5rem; background: #f9fafb; border-radius: 1rem; } .slide { flex: 0 0 calc((100% - 3rem) / 3); height: 250px; object-fit: cover; border-radius: 0.75rem; } }
+        @media (min-width: 768px) and (max-width: 1023px) { .slides-container { flex-wrap: wrap; gap: 1.5rem; padding: 1.5rem; background: #f9fafb; border-radius: 1rem; } .slide { flex: 0 0 calc((100% - 1.5rem) / 2); height: 250px; object-fit: cover; border-radius: 0.75rem; } }
+        @media (max-width: 767px) { .slides-container { overflow-x: auto; scroll-behavior: smooth; } .slide { min-width: 100%; height: 250px; object-fit: cover; } }
+        .project-slider .slides-container { display: flex; flex-wrap: wrap; transition: transform 0.5s ease; gap: 0; }
+        .project-slider .slide { border-radius: 0; }
+        @media (min-width: 1024px) { .project-slider .slides-container { gap: 0; } .project-slider .slide { flex: 0 0 calc((100% - 0px) / 1); min-width: auto; height: 300px; } }
+        @media (min-width: 768px) and (max-width: 1023px) { .project-slider .slide { flex: 0 0 100%; min-width: auto; height: 300px; } }
+        @media (max-width: 767px) { .project-slider .slides-container { display: flex; overflow-x: auto; flex-wrap: nowrap; scroll-behavior: smooth; } .project-slider .slide { min-width: 100%; height: 250px; } }
+        .detail-gallery .slides-container { display: grid; grid-auto-flow: column; gap: 1rem; transition: transform 0.5s ease; overflow: hidden; }
+        .detail-gallery .slide { width: 100%; height: 300px; object-fit: cover; border-radius: 0.5rem; }
+        @media (min-width: 1024px) { .detail-gallery .slides-container { grid-template-columns: repeat(3, 1fr); padding: 0; background: transparent; } }
+        @media (min-width: 768px) and (max-width: 1023px) { .detail-gallery .slides-container { grid-template-columns: repeat(2, 1fr); padding: 0; background: transparent; } }
+        @media (max-width: 767px) { .detail-gallery .slides-container { grid-template-columns: 1fr; overflow-x: auto; padding: 0; } .detail-gallery .slide { height: 250px; } }
+        
+        .project-card { overflow: visible; }
+        .project-card-image { position: relative; padding: 1.25rem; margin: 1.25rem 1.25rem 0; border-radius: 1.75rem; background: linear-gradient(135deg, #fef3c7 0%, #fde68a 45%, #fff7ed 100%); --project-card-ring: rgba(17, 24, 39, 0.08); }
+        .project-card-image::before { content: ''; position: absolute; inset: 0.4rem; border-radius: 1.4rem; border: 1px solid var(--project-card-ring); pointer-events: none; }
+        .project-card-image::after { content: ''; position: absolute; left: 50%; bottom: -1.5rem; width: 60%; height: 2.5rem; transform: translateX(-50%); background: radial-gradient(circle, rgba(251, 191, 36, 0.45), rgba(251, 191, 36, 0)); filter: blur(12px); opacity: 0; transition: opacity 0.3s ease; }
+        .project-card:hover .project-card-image::after { opacity: 1; }
+        .project-card-image .project-thumb { border-radius: 1.25rem; box-shadow: 0 25px 50px rgba(15, 23, 42, 0.25); transition: transform 0.5s ease, box-shadow 0.3s ease; }
+        .project-card:hover .project-thumb { transform: translateY(-6px) scale(1.02); box-shadow: 0 35px 60px rgba(15, 23, 42, 0.35); }
+        @media (max-width: 768px) { .project-card-image { margin: 1rem 1rem 0; padding: 0.9rem; } }
+        
+        .reels-carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }
+        .reels-carousel::-webkit-scrollbar { display: none; }
+        .reel-card { flex: 0 0 auto; width: 280px; scroll-snap-align: center; margin-right: 20px; }
+        @media (min-width: 768px) { .reel-card { width: 320px; } }
+        .nav-link { transition: color 0.3s; }
+        .nav-link:hover { color: #d97706; }
+        .nav-link.active { color: #d97706; font-weight: 600; }
+        .desktop-project .project-dropdown { display: none; }
+        .desktop-project .project-dropdown::before { content: ''; position: absolute; top: -20px; left: 0; width: 100%; height: 20px; background: transparent; }
+        .desktop-project:hover .project-dropdown, .desktop-project:focus-within .project-dropdown { display: block; animation: fadeInUp 0.3s ease-out forwards; }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideInLeft { from { opacity: 0; transform: translateX(-50px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes slideInRight { from { opacity: 0; transform: translateX(50px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes zoomIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .7; } }
+        .animate-fadeIn { animation: fadeIn 1s ease-out; }
+        .animate-fadeInUp { animation: fadeInUp 0.8s ease-out; }
+        .animate-fadeInDown { animation: fadeInDown 0.8s ease-out; }
+        .animate-slideInLeft { animation: slideInLeft 0.8s ease-out; }
+        .animate-slideInRight { animation: slideInRight 0.8s ease-out; }
+        .animate-zoomIn { animation: zoomIn 0.6s ease-out; }
+        .animate-bounce { animation: bounce 2s infinite; }
+        .animate-pulse { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        .animate-delay-100 { animation-delay: 0.1s; }
+        .animate-delay-200 { animation-delay: 0.2s; }
+        .animate-delay-300 { animation-delay: 0.3s; }
+        .animate-delay-400 { animation-delay: 0.4s; }
+        .animate-delay-500 { animation-delay: 0.5s; }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .scroll-reveal.revealed { opacity: 1; transform: translateY(0); }
+        .product-gallery { display: flex; flex-direction: column; gap: 1rem; }
+        .gallery-main-image { width: 100%; height: 400px; border-radius: 12px; overflow: hidden; position: relative; background-color: #f3f4f6; margin-bottom: 0.5rem; }
+        .gallery-main-image img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.3s ease; }
+        .gallery-thumbs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 10px; scroll-behavior: smooth; }
+        .gallery-thumbs::-webkit-scrollbar { height: 6px; }
+        .gallery-thumbs::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+        .gallery-thumbs::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+        .gallery-thumbs::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+        .gallery-thumb { flex: 0 0 80px; height: 80px; border-radius: 8px; overflow: hidden; cursor: pointer; border: 2px solid transparent; transition: all 0.2s ease; opacity: 0.7; }
+        .gallery-thumb.active { border-color: #d97706; opacity: 1; }
+        .gallery-thumb:hover { opacity: 1; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; }
+        @media (min-width: 768px) { .gallery-main-image { height: 550px; } .gallery-thumb { flex: 0 0 100px; height: 100px; } }
+    </style>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "হাওলাদার এন্টারপ্রাইজ",
+        "description": "ঘরের হাট বাংলাদেশের সেরা কাঠের ঘর, জাপানী কটেজ, রিসোর্ট নির্মাতা। ১০০% বিশুদ্ধ লোহা কাঠ দিয়ে টেকশই ও শৌখিন ঘর তৈরি করি।",
+        "url": "https://ghorerhaat.net",
+        "telephone": "+8801923192578",
+        "address": { "@type": "PostalAddress", "streetAddress": "কলাবাগান কাঠপট্টি, লৌহজং, মুন্সিগঞ্জ", "addressLocality": "Munshiganj", "addressCountry": "BD" },
+        "sameAs": [ "https://www.facebook.com/profile.php?id=100071514891014", "https://wa.me/8801923192578" ]
+    }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center"><img src="/assets/img/ghorer-hut-logo.webp" alt="হাওলাদার এন্টারপ্রাইজ" class="h-12 w-auto"></a>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="/" class="nav-link active">হোম</a></li>
+                <li><a href="/about/" class="nav-link ">আমাদের সম্পর্কে</a></li>
+                <li class="relative group desktop-project">
+                    <button class="nav-link flex items-center gap-2" aria-haspopup="true" aria-expanded="false">আমাদের প্রজেক্ট <i class="fas fa-chevron-down text-xs"></i></button>
+                    <div class="project-dropdown absolute left-0 mt-3 w-64 bg-white shadow-xl border border-gray-100 rounded-xl py-3">
+                        <a href="/ektola-single/" class="block px-4 py-2 hover:bg-amber-50">একতলা সিংগেল ঘর</a>
+                        <a href="/ektola-baranda/" class="block px-4 py-2 hover:bg-amber-50">একতলা বারান্দা ঘর</a>
+                        <a href="/dertola-baranda/" class="block px-4 py-2 hover:bg-amber-50">দেড়তলা বারান্দা ঘর</a>
+                        <a href="/europio-cottage/" class="block px-4 py-2 hover:bg-amber-50">ইউরোপীয় কটেজ</a>
+                        <a href="/tintola-ghor/" class="block px-4 py-2 hover:bg-amber-50">তিনতলা ঘর</a>
+                        <a href="/aritola-ghor/" class="block px-4 py-2 hover:bg-amber-50">আড়াইতলা ঘর</a>
+                        <a href="/single-dotala-ghor/" class="block px-4 py-2 hover:bg-amber-50">সিংগেল দোতলা ঘর</a>
+                    </div>
+                </li>
+                <li><a href="/contact/" class="nav-link ">যোগাযোগ</a></li>
+            </ul>
+            <button class="md:hidden text-2xl" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </nav>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t p-4">
+            <ul class="space-y-4 font-medium">
+                <li><a href="/" class="block">হোম</a></li>
+                <li><a href="/about/" class="block">আমাদের সম্পর্কে</a></li>
+                <li><p class="block font-semibold text-gray-800">আমাদের প্রজেক্ট</p>
+                    <div class="mt-2 ml-4 space-y-2 text-sm">
+                        <a href="/ektola-single/" class="block">একতলা সিংগেল ঘর</a>
+                        <a href="/ektola-baranda/" class="block">একতলা বারান্দা ঘর</a>
+                        <a href="/dertola-baranda/" class="block">দেড়তলা বারান্দা ঘর</a>
+                        <a href="/europio-cottage/" class="block">ইউরোপীয় কটেজ</a>
+                        <a href="/tintola-ghor/" class="block">তিনতলা ঘর</a>
+                        <a href="/aritola-ghor/" class="block">আড়াইতলা ঘর</a>
+                        <a href="/single-dotala-ghor/" class="block">সিংগেল দোতলা ঘর</a>
+                    </div>
+                </li>
+                <li><a href="/contact/" class="block">যোগাযোগ</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+<!-- Hero Section -->
+<section class="hero-gradient h-[600px] flex items-center justify-center text-center text-white px-4">
+    <div class="max-w-4xl">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight animate-fadeInDown">উন্নতমানের টেকসই ঘর বা রিসোর্ট তৈরিতে আমরাই সেরা</h1>
+        <p class="text-xl md:text-2xl mb-8 opacity-90 animate-fadeInUp animate-delay-200">আপনার স্বপ্ন বাস্তবায়নের লক্ষে আমরা সর্বদা প্রস্তুত। আপনার পরিকল্পনা নিয়ে আমাদের সাথে আলোচনা করুন এবং আপনার স্বপ্ন বাস্তবায়ন করুন।</p>
+        
+        <div class="flex flex-wrap justify-center gap-4 animate-fadeInUp animate-delay-300">
+            <a href="tel:+88001923192578" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-full font-bold transition flex items-center gap-2 hover-scale" aria-label="Call Us">
+                <i class="fas fa-phone"></i> কল করুন
+            </a>
+            <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-bold transition flex items-center gap-2 hover-scale" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i> ইমু / হোয়াটসঅ্যাপ
+            </a>
+        </div>
+        
+        <div class="mt-8 bg-black/40 inline-block px-6 py-2 rounded-lg backdrop-blur-sm">
+            <p class="text-lg">প্রতিদিন: 09:00 AM - 17:00 PM</p>
+            <p class="text-sm">যোগাযোগ: +88001923192578</p>
+        </div>
+    </div>
+</section>
+
+<!-- Company Info Section -->
+<section class="py-12 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-32 h-32 bg-amber-200 rounded-full opacity-20 -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-amber-100 max-w-5xl mx-auto -mt-20">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-5xl font-bold text-amber-900 mb-2">হাওলাদার এন্টারপ্রাইজ</h2>
+                <div class="flex items-center justify-center gap-2 text-amber-700 font-semibold text-lg">
+                    <i class="fas fa-user-tie"></i>
+                    <span>প্রোপ্রাইটর: MD FOYSAL AHMED</span>
+                </div>
+                <div class="w-32 h-1 bg-gradient-to-r from-amber-400 to-amber-600 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 text-center md:text-left relative">
+                <!-- Vertical Divider (Desktop) -->
+                <div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-px bg-gray-200"></div>
+
+                <!-- Shop Address -->
+                <div class="flex flex-col items-center md:items-start p-4 hover:bg-amber-50 rounded-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 text-amber-700 rounded-full flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fas fa-store-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">দোকান</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed text-center md:text-left">
+                        কলাবাগান কাঠপট্টি, লৌহজং, মুন্সিগঞ্জ
+                    </p>
+                </div>
+
+                <!-- Workshop Address -->
+                <div class="flex flex-col items-center md:items-start p-4 hover:bg-amber-50 rounded-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 text-amber-700 rounded-full flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">ওয়ার্কশপ</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed text-center md:text-left">
+                        ঘোড়দৌড় মাদবর বাড়ি ব্রীজ সংলগ্ন, লৌহজং, মুন্সিগঞ্জ
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Projects Showcase -->
+<section id="projects" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16 scroll-reveal">
+            <h2 class="text-3xl md:text-4xl font-bold text-amber-900 mb-4">আমাদের প্রজেক্ট শোকেস</h2>
+            <p class="text-gray-600">আমাদের সেরা কিছু কাজের নমুনা নিচে দেওয়া হলো</p>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- Project 1 -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/ektola-single/WhatsApp-Image-2026-01-15-at-12.03.03-PM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="একতলা সিংগেল ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">একতলা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">একতলা সিংগেল ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">টিন কাঠের মান ও সাইজ ভেদে দাম ২ লাখ টাকা থেকে ৪ লাখ টাকা পর্যন্ত হয়ে থাকে।</p>
+                        <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ২,০০,०००- ৪,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                        <a href="/ektola-single/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                            বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/ektola/WhatsApp-Image-2026-01-15-at-12.31.13-PM-(1).jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="একতলা বারান্দা ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">বারান্দা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">একতলা বারান্দা ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">কাঠের মান এবং সাইজ অনুযায়ী ৩ লাখ টাকা থেকে ৭ লাখ টাকা পরবে।</p>
+                        <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৩,००,००० - ৭,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                        <a href="/ektola-baranda/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                            বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/dertola/WhatsApp-Image-2026-01-16-at-9.39.20-AM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="দেড়তলা বারান্দা ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">দেড়তলা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">দেড়তলা বারান্দা ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">সাইজ এবং কাঠ অনুযায়ী এই ঘরগুলো ৪ লাখ টাকা থেকে ১০ লাখ টাকা দাম পরবে।</p>
+                        <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৪,००,००० - ১०,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                        <a href="/dertola-baranda/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                            বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                </div>
+            </article>
+
+            <!-- Project 4: ইউরোপীয় কটেজ -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/europio/WhatsApp-Image-2026-01-17-at-9.49.27-PM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="ইউরোপীয় কটেজ" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">কটেজ</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">ইউরোপীয় কটেজ</h3>
+                    <p class="text-gray-600 text-sm mb-4">কাঠের মান অনুযায়ী প্রতি বর্গফুট ৯০০ টাকা থেকে ১৭০০ টাকা।</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৯০০ - ১,৭০০ / বর্গফুট</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                    <a href="/europio-cottage/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                        বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 5: তিনতলা ঘর -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/tintola-ghor/WhatsApp-Image-2026-01-17-at-9.47.06-PM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="তিনতলা ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">তিনতলা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">তিনতলা ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">কাঠ ও টিনের মান অনুযায়ী ৫০ লাখ টাকা থেকে ১.৫ কোটি টাকা।</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৫০,००,००० - ১,৫०,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                    <a href="/tintola-ghor/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                        বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 6: আড়াইতলা ঘর -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/aritola-ghor/WhatsApp-Image-2026-01-17-at-9.45.23-PM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="আড়াইতলা ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">আড়াইতলা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">আড়াইতলা ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">কাঠ ও টিনের মান অনুযায়ী ৮ লাখ টাকা থেকে ৩০ লাখ।</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৮,००,००० - ৩০,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                    <a href="/aritola-ghor/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                        বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 7: সিংগেল দোতলা ঘর -->
+            <article class="bg-white rounded-2xl shadow-xl border border-gray-100 group hover-lift scroll-reveal project-card">
+                <div class="project-card-image">
+                    <img src="/assets/img/single-dotala-ghor/WhatsApp-Image-2026-01-17-at-9.44.05-PM.jpeg" class="project-thumb w-full h-64 object-cover transition-transform duration-500" alt="সিংগেল দোতলা ঘর" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full uppercase">দোতলা ঘর</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">সিংগেল দোতলা ঘর</h3>
+                    <p class="text-gray-600 text-sm mb-4">কাঠের মান ও সাইজ অনুযায়ী ৫ লাখ থেকে ৯ লাখ।</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-amber-700 font-bold">৳ ৫,০০,००० - ৯,००,०००</span>
+                        <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="text-green-600 hover:scale-110 transition" aria-label="WhatsApp Inquiry">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                    </div>
+                    <a href="/single-dotala-ghor/" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-lg font-bold transition">
+                        বিস্তারিত দেখুন <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<!-- Services Section -->
+<section class="py-20 container mx-auto px-4 bg-gray-50">
+    <div class="text-center mb-16 scroll-reveal">
+        <h2 class="text-3xl md:text-4xl font-bold text-amber-900 mb-4">আমাদের সার্ভিসসমুহ</h2>
+        <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+        <article class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-amber-600 hover:shadow-xl transition hover-lift scroll-reveal">
+            <div class="h-48 bg-gray-200 rounded-xl mb-6 overflow-hidden">
+                <img src="/assets/img/gallery/615378723_896692309391257_6283726958523997063_n.jpg" alt="ঘর বা রিসোর্ট তৈরি" class="w-full h-full object-cover hover-scale" loading="lazy">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">ঘর বা রিসোর্ট তৈরি</h3>
+            <p class="text-gray-600">আমরাই আপনাকে দিব ১০০% বিশুদ্ধ লোহা কাঠ। আপনি চাইলে রেডিমেড ঘর ও ক্রয় করতে পারেন। যাচাই করে – সঠিক দাম দিয়ে সঠিক পণ্য ক্রয় করুন।</p>
+        </article>
+
+        <article class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-amber-600 hover:shadow-xl transition hover-lift scroll-reveal">
+            <div class="h-48 bg-gray-200 rounded-xl mb-6 overflow-hidden">
+                <img src="/assets/img/gallery/615703759_896692362724585_8827797711777441641_n.jpg" alt="রেডিমেট বা নিজস্ব নকশা" class="w-full h-full object-cover hover-scale" loading="lazy">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">রেডিমেট বা নিজস্ব নকশা</h3>
+            <p class="text-gray-600">ইউনিক কাঠের ডুপ্লেক্স ঘর, জাপানি কটেজ, একতলা থেকে আড়াইতলা ঘর, অফিস বা রেস্টুরেন্ট কিনতে পারবেন এবং আপনার নিজস্ব ডিজাইনে বানাতে পারবেন।</p>
+        </article>
+
+        <article class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-amber-600 hover:shadow-xl transition hover-lift scroll-reveal">
+            <div class="h-48 bg-gray-200 rounded-xl mb-6 overflow-hidden flex items-center justify-center text-amber-600 text-6xl">
+                <i class="fas fa-headset animate-bounce"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">বিক্রয় পরবর্তী সেবা</h3>
+            <p class="text-gray-600">আমাদের থেকে পণ্য ক্রয় করলে আপনি ২৪/৭ সাপোর্ট পাবেন। আমাদের দক্ষ কারিগর আপনার যেকোনো সমস্যা সমাধানে সর্বদা বদ্ধ পরিকর।</p>
+        </article>
+    </div>
+</section>
+
+<!-- Repair Section -->
+<section class="bg-amber-900 text-white py-16 px-4">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-8 scroll-reveal">
+        <div class="max-w-2xl text-center md:text-left">
+            <h2 class="text-3xl font-bold mb-4">ঘর বানানো, রেস্টুরেন্ট বা জাপানী কটেজ মেরামত</h2>
+            <p class="text-lg opacity-80">আমাদের দক্ষ টিম আপনার পুরাতন কাঠের ঘর বা কটেজকে নতুনের মতো মেরামত করে দিতে সক্ষম। এখনই যোগাযোগ করুন!</p>
+        </div>
+        <a href="tel:+88001923192578" class="bg-white text-amber-900 px-10 py-4 rounded-full font-bold text-xl hover:bg-amber-100 transition shadow-lg hover-scale animate-pulse" aria-label="Call for Repair Service">
+            কল করুন
+        </a>
+    </div>
+</section>
+
+<!-- Image Marquee -->
+<section class="py-12 bg-white overflow-hidden">
+    <div class="text-center mb-8 scroll-reveal">
+        <h2 class="text-2xl font-bold text-gray-700">আমাদের কাজের কিছু স্থিরচিত্র</h2>
+    </div>
+    <div class="marquee-container" aria-label="Project Gallery Marquee">
+        <div class="marquee-content">
+            <div class="marquee-item"><img src="/assets/img/gallery/593558830_867168052343683_2603859451888216429_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/593581182_867168122343676_6589927763329047225_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/606075944_883564554037366_1711758710981559905_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৩" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/609027900_890258146701340_3253313708960916457_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৪" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/609045541_890258463367975_7646691336209650139_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৫" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/609185625_890258326701322_6556104462863363616_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৬" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/610806857_890258410034647_274585851261493578_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৭" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/610834322_890258590034629_3023520175049868101_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৮" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/610875726_890258546701300_8703624769685603304_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ৯" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/610890142_890258196701335_3754877054035640290_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১০" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/611121169_890258370034651_8826775235503224571_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১১" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/612116912_892534333140388_6629899133484600752_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১২" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/612318957_892534386473716_6148128173807663267_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৩" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615063133_896019946125160_7834631398530373859_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৪" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615378723_896692309391257_6283726958523997063_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৫" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615412483_896692259391262_8842309780610446605_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৬" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615425509_896692222724599_6040044424189349395_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৭" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615428926_896692129391275_3691367679305069814_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৮" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615466262_896692582724563_2344204407829086485_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ১৯" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615472311_896692499391238_5140915208065074687_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২০" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615703759_896692362724585_8827797711777441641_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২১" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615703820_898165982577223_8744239613186307122_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২২" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615820652_898165922577229_5787521920437187185_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২৩" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615823445_896692532724568_3757345334608040060_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২৪" loading="lazy"></div>
+            <div class="marquee-item"><img src="/assets/img/gallery/615866797_898165872577234_5043533115004864602_n.jpg" class="w-full h-full object-cover" alt="ঘরের হাট প্রজেক্ট ২৫" loading="lazy"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Facebook Reels Carousel Section -->
+<section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4">
+        <div class="flex justify-between items-end mb-8 scroll-reveal">
+            <div class="text-left">
+                <h2 class="text-3xl font-bold text-gray-800">আমাদের ফেসবুক রিলস</h2>
+                <p class="text-gray-600 mt-2">আমাদের সাম্প্রতিক কাজের ভিডিওগুলো দেখুন</p>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="scrollReels(-1)" class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:bg-amber-600 hover:text-white transition hover-scale" aria-label="Previous Reel">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button onclick="scrollReels(1)" class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:bg-amber-600 hover:text-white transition hover-scale" aria-label="Next Reel">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="reelsContainer" class="reels-carousel pb-4">
+            <!-- Reel 1 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/1988225451946487" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r1.jpg" alt="রিলস ১" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-blue-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Reel 2 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/1149868030690644" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r2.jpg" alt="রিলস ২" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-pink-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Reel 3 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/886590610566949" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r3.jpg" alt="রিলস ৩" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-green-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Reel 4 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/1890257181580744" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r4.jpg" alt="রিলস ৪" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-orange-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Reel 5 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/863162689420160" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r5.jpg" alt="রিলস ৫" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-indigo-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Reel 6 -->
+            <div class="reel-card">
+                <a href="https://www.facebook.com/reel/1388570519459476" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="aspect-[9/16] rounded-2xl overflow-hidden shadow-xl relative group cursor-pointer hover:scale-105 transition-transform duration-300">
+                        <img src="/assets/img/reels/r6.jpg" alt="রিলস ৬" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col items-center justify-center text-white p-6">
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-teal-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-play text-2xl"></i>
+                            </div>
+                            <p class="absolute bottom-4 text-center text-lg font-bold">Facebook এ দেখুন</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center scroll-reveal">
+            <a href="https://www.facebook.com/profile.php?id=100071514891014" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition hover-scale" aria-label="Visit Facebook Page">
+                <i class="fab fa-facebook"></i> আরও ভিডিও দেখুন
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Location Section -->
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12 scroll-reveal">
+            <h2 class="text-3xl font-bold text-amber-900 mb-4">আমাদের লোকেশন</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+            <!-- Addresses -->
+            <div class="space-y-6 animate-fadeInLeft">
+                <div class="bg-amber-50 p-8 rounded-2xl border border-amber-100 shadow-md hover:shadow-lg transition">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-700 flex-shrink-0">
+                            <i class="fas fa-store text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">দোকান</h3>
+                            <p class="text-gray-700 font-medium">কলাবাগান কাঠপট্টি,</p>
+                            <p class="text-gray-600">লৌহজং, মুন্সিগঞ্জ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-amber-50 p-8 rounded-2xl border border-amber-100 shadow-md hover:shadow-lg transition">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-700 flex-shrink-0">
+                            <i class="fas fa-hammer text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">ওয়ার্কশপ</h3>
+                            <p class="text-gray-700 font-medium">ঘোড়দৌড় মাদবর বাড়ি ব্রীজ সংলগ্ন,</p>
+                            <p class="text-gray-600">লৌহজং, মুন্সিগঞ্জ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="animate-fadeInRight h-[400px] rounded-2xl overflow-hidden shadow-xl border-4 border-gray-100">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3659.743179738907!2d90.33528137207031!3d23.4697265625!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755a1a0428004c1%3A0xc991e578ee0c3a4d!2zU2hhaGphaGFuIE1hc3RlciBIb3VzZSAo4Kas4KeA4KawIOCmruCngeCmleCnjeCmpOCmv-Cmr-Cni-CmpuCnjeCmp-Cmvik!5e0!3m2!1sen!2sbd!4v1768843076576!5m2!1sen!2sbd" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="হাওলাদার এন্টারপ্রাইজ Location Map">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+
+</main>
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-12">
+            <div>
+                <h3 class="text-2xl font-bold text-amber-500 mb-6"><a href="/" class="hover:text-amber-400 transition">হাওলাদার এন্টারপ্রাইজ</a></h3>
+                <p class="text-gray-400 mb-4">উন্নতমানের কাঠের ঘর ও কটেজ নির্মাতা ও বিক্রেতা। আপনার স্বপ্নের ঘর বানাতে আমরা বিশ্বস্ত সঙ্গী।</p>
+                <div class="flex space-x-4">
+                    <a href="https://www.facebook.com/profile.php?id=100071514891014" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:scale-110 transition" aria-label="Facebook Page"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/8801923192578" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center hover:scale-110 transition" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-6">যোগাযোগ করুন</h3>
+                <ul class="space-y-4 text-gray-400">
+                    <li><i class="fas fa-user text-amber-500 mr-2"></i> MD FOYSAL AHMED (Proprietor)</li>
+                    <li><i class="fas fa-phone text-amber-500 mr-2"></i><a href="tel:+8801923192578" class="hover:text-white transition">01923192578</a>, <a href="tel:+8801783309056" class="hover:text-white transition">01783309056</a></li>
+                    <li><i class="fas fa-envelope text-amber-500 mr-2"></i><a href="mailto:ahmedfoysal2578@gmail.com" class="hover:text-white transition">ahmedfoysal2578@gmail.com</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-6">ঠিকানা</h3>
+                <p class="text-gray-400"><i class="fas fa-map-marker-alt text-amber-500 mr-2"></i>কলাবাগান কাঠপট্টি, লৌহজং, মুন্সিগঞ্জ</p>
+                <a href="/contact/" class="mt-4 inline-block text-amber-500 hover:text-white transition underline underline-offset-4">ম্যাপে আমাদের অবস্থান দেখুন</a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-gray-500 text-sm">
+            <p>&copy; 2026 হাওলাদার এন্টারপ্রাইজ. All Rights Reserved.</p>
+            <p class="mt-2">Developed by <a href="https://wa.me/8801961547802" target="_blank" rel="noopener noreferrer" class="text-amber-500 hover:text-amber-400 transition">Omar Faruk</a></p>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() { const menu = document.getElementById('mobileMenu'); menu.classList.toggle('hidden'); }
+        function scrollReels(direction) { const container = document.getElementById('reelsContainer'); if (container) { container.scrollBy({ left: direction * 340, behavior: 'smooth' }); } }
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('mobileMenu');
+            const button = event.target.closest('button');
+            if (!menu.contains(event.target) && !button && !menu.classList.contains('hidden')) { menu.classList.add('hidden'); }
+        });
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll('.scroll-reveal');
+            reveals.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (elementTop < windowHeight - 100) { element.classList.add('revealed'); }
+            });
+        }
+        window.addEventListener('scroll', revealOnScroll);
+        document.addEventListener('DOMContentLoaded', revealOnScroll);
+        revealOnScroll();
+        function changeGalleryImage(src, thumbElement) {
+            const mainImage = document.getElementById('mainGalleryImage');
+            if (mainImage) {
+                mainImage.style.opacity = '0.5';
+                setTimeout(() => { mainImage.src = src; mainImage.style.opacity = '1'; }, 200);
+            }
+            const thumbs = document.querySelectorAll('.gallery-thumb');
+            thumbs.forEach(thumb => thumb.classList.remove('active'));
+            if (thumbElement) {
+                thumbElement.classList.add('active');
+                thumbElement.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            }
+        }
+    </script>
+</body>
+</html>
